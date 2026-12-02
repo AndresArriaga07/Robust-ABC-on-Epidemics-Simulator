@@ -23,10 +23,10 @@ def simulate_sir(
     reporting: str = "binomial",
     reporting_precision: float = 20.0,
 ) -> dict[str, np.ndarray]:
-    """Simulate a discrete-time stochastic SIR epidemic.
+    """Simulate a discrete time stochastic SIR epidemic.
 
     The inference model assumes ``reporting='binomial'``.  The
-    ``beta_binomial`` option creates observation-model misspecification by
+    ``beta_binomial`` option creates observation model misspecification by
     allowing the reporting probability to vary from day to day.
     """
     s = config.population - config.initial_infected
